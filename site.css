@@ -587,3 +587,4 @@ footer .f-top li span{white-space:nowrap}
 @media (max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:440px){.nav .sig{font-size:16px;letter-spacing:.13em}.nav .wrap{gap:8px}.lang-btn{padding:6px 8px}}
 @media (max-width:900px){.procura .water{filter:brightness(.95)}}
+.hero .beat-final{top:clamp(290px,36%,420px)}@media (max-width:640px){.hero .beat-final{top:clamp(300px,40%,420px)}}
